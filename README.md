@@ -28,7 +28,7 @@ This project has OS support for Linux and Windows.
     - Run Jena Fuseki wit the the configuration at ```/FSR/DigitalTwin/Server/tools/LaunchJenaFuseki/run/configuration/fsrtriples.ttl```
     - Launch the knowledge server with DotNet ```/FSR/DigitalTwin/Server/src/FSR.DigitalTwin/FSR.DigitalTwin.csproj```
 4. Run the simulation
-    - Go to scene ```FSR/DigitalTwin/Client/Unity/FSR.DigitalTwin.Client.Unity/Assets/FSR/Scenes/UseCases/```
+    - Go to scene ```/FSR/DigitalTwin/Client/Unity/FSR.DigitalTwin.Client.Unity/Assets/FSR/Scenes/UseCases/CapitalGoods.unity```
     - Enter play mode
     - Press *Connect*
     - Press *Run Simulation*
