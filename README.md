@@ -41,6 +41,4 @@ This project has OS support for Linux and Windows.
     - Change view: [E]
     - Toggle free mouse: [V]
 
-**Note**: If you have questions or suggestions that are not suitable for discussion within the issues section, feel free to send an e-mail to raoul.zebisch@uni-a.de.
-
 **Licence**: MIT
