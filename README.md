@@ -1,7 +1,7 @@
 # ARSO2026-Reproduce
 ![image](./VirtualWorkspace.png)
 
-This repository contains the knowledge server with our deployed ontological model [Sobots](https://github.com/Neroware/Sobots) presented for [IEEE ARSO 2026](https://ieee-arso.org/).
+This repository contains the knowledge server with our deployed ontological model [Sobots](https://github.com/Neroware/Sobots/tree/fsr/public/anonym) presented for [IEEE ARSO 2026](https://ieee-arso.org/).
 
 The system performs an interactive collaborative assembly using skill-based processing combined with BDI agent modelling.
 
